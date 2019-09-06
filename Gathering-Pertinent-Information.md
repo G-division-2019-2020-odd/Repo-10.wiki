@@ -3,7 +3,7 @@ For an upcoming event in KLETECH, there is a need for a fully automatic Wax Carv
 ### Introduction:-
 Wax Carving is thr shaping of wax using tools usually associated with machining: rotary tools, saws, files and burins or gravers. Actual knives can be used and most certainly are, but the hardness of the material is such that they are not the ideal tool, generally.
 A fully Automatic robotic wax carving machine is a device which will take an input from the user to select the desired wax model and then carve a wax piece to produce the model. All this will be done with the use of motors, gears, metal brackets, solenoids and more components. Manufacturers and Designers have been designing and manufacturing these machines for a while now and are already in use in many jewellery shops to showcase some jewellery models. In order to design and build a wax carving machine, one must obtain a myriad of crucial skills for the interdisciplinary artform, including knowledge of jewellery, electrical engineering, computer science, mechanical engineering, and machining (how to use a mill, lathe and welding equipment). From programming microcontrollers, to programming real-time system code, to using motors, gears and solenoids in conjunction with sensor technology while still having an artistic mind about the look, feel, transportability of the devices being designed, and most importantly, the designing skills to create brilliant looking wax models.
-### 1. What kind of Information Sources are to be searched for?
+### 1.Information sources
 YouTube Videos and Other Online Websites
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/existing%20solution%202.jpg)
@@ -24,9 +24,35 @@ DIY Programmed Motor
 ![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/mini%20cnc.jpg)
 
 Using a motor, some gears and a frame made out of any feasible material like wood and an arduino board, a machine is constructed which carves wax vertically and slowly. This is comparatively less advanced than the CNC Machine but is significantly cheaper and not meant only for industrial purpose.
-3. Some of the DIY Projects
-123Waxring Project by Deskproto
 
+### 3. Some of the DIY Projects
+123Waxring Project by Deskproto
+A revolutionary new approach, making it really easy to create jewelry wax models.
+
+So far the creation of jewelry wax models on a CNC milling machine has been more complex than on a 3D wax printer. For milling it was needed to mount the correct fixtures, create a wax-block of the correct size, mount the correct cutters, set the workpiece zero points and so on.
+
+We proudly present the revolutionary new 123WaxRing system (patented) that eliminates most of these steps. Three times you need to fasten one screw, that's all.
+1. How does it work
+2. Advantages
+3. Limitations
+4. Sherline-Roland adapter
+5. Availability and prices
+6. Resources
+7. 123WaxModel
+
+### 1. How does it work
+The 123WaxRing system is a combination of the 123WaxRing Wizard in the DeskProto CAM software and the 123WaxRing Fixture for your milling machine.
+
+The 123WaxRing fixture offers two clamping planes, with two positioning pins each. Pre-shaped wax disks are available that exactly fit these pins, they can be clamped onto the fixture using one screw. The ring model is then machined from three sides: side 1 and 2 lying flat on the horizontal clamping surface, side 3 (rotation axis machining) on the vertical clamping surface. This is a very easy process with very accurate results.
+The 123WaxRing wizard prepares the toolpaths for this milling process: a sequence of just eleven dialog screens that allows you to select the geometry file, orientate it, choose which wax block to use, choose supports and precision, decide if roughing is needed, calculate the toolpaths and send them to the machine.
+Watch the short movie above, which shows you the complete process.
+
+The system accepts jewelry designs from any 3D CAD system, for instance Rhino, Jewelcad, Matrix, 3Design. Toolpaths also can be generated for any CNC milling machine. The fixture has been made to fit the Roland Jewela machine (JWX-10), however with an Adapter many other machines can be used as well (rotation axis needed).
+Note: the fixture works well with the Roland MDX-40, however on the new MDX-40A the rotation axis is too far to the left, positioning the fixture partially outside the machine's working area.
+![image](https://www.deskproto.com/photos/123waxblocks.jpg)
+![image](https://www.deskproto.com/photos/123onjewela.jpg)
+
+Link: https://www.deskproto.com/products/123waxring.php
 # Wax carving tools for beginners (those you’ll definitely need)
 
 Sheet wax or wax tubes?
