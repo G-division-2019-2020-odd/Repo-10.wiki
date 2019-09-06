@@ -121,4 +121,9 @@ If you’re already familiar with pendant motors for drilling and polishing meta
 
 These are our top picks when it comes to wax carving tools. Whatever stage you’re at – whether you’re a complete beginner, or pro looking to revamp your tool kit – find everything you need from our selection of wax carving tools and wax working equipment.
 
+###Equipments used:
+
+###Arduino starter kit:
+|s.no|component name|quantity|image links|price|
+|---|------------------|------|-----------------------------------------------------|-------|
 
