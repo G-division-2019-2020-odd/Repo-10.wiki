@@ -21,7 +21,7 @@ Mini CNC Machine
 A Mini CNC Machine is widely being used for the purpose of wax carving mainly in the Jewelry Design Industry. With a high speed motor, programmable circuit board and a high end computer connected to the machine to feed the 3D Designs, the Mini CNC Machine can carve a small piece in just about 10 minutes. However, this method is expensive to purchase and setup.
 DIY Programmed Motor
 
-![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/mini%20cnc2.jpg)
+![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/mini%20cnc.jpg)
 
 Using a motor, some gears and a frame made out of any feasible material like wood and an arduino board, a machine is constructed which carves wax vertically and slowly. This is comparatively less advanced than the CNC Machine but is significantly cheaper and not meant only for industrial purpose.
 3. Some of the DIY Projects
