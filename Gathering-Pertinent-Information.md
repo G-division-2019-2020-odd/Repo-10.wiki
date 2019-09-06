@@ -124,6 +124,8 @@ These are our top picks when it comes to wax carving tools. Whatever stage youâ€
 ###Equipments used:
 
 ###Arduino starter kit:
+
 |s.no|component name|quantity|image links|price|
+
 |---|------------------|------|-----------------------------------------------------|-------|
 
