@@ -11,6 +11,7 @@
 |09|Time for designing the machine|3 Months|C|
 |10|portable machine?|yes|O|
 |11|how many shapes do you want carve?|2|C|
+|12|
 
 
 # Pairwise comparision chart(PCC)
