@@ -27,7 +27,8 @@ Using a motor, some gears and a frame made out of any feasible material like woo
 3. Some of the DIY Projects
 123Waxring Project by Deskproto
 
-Wax carving tools for beginners (those you’ll definitely need)
+# Wax carving tools for beginners (those you’ll definitely need)
+
 Sheet wax or wax tubes?
 Depending on the project you’ve decided to start with you’ll need to know whether your project will require wax blocks or wax tubes.
 
