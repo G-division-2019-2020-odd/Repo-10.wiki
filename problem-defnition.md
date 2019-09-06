@@ -24,6 +24,6 @@
 
 
 ##  Problem definition:
-Design a wax carving machine which is saftier and durable, portable,semiautomated and which is of the volume 2^3 ft having the cost of Rs.4000 or less and usable on electricity and user friendly.
+Design a wax carving machine which is saftier and durable, portable,semiautomated and which is of the volume 2 cubic ft having the cost of Rs.4000 or less and usable on electricity and user friendly.
 
 
