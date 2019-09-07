@@ -54,7 +54,7 @@ The 123WaxRing fixture offers two clamping planes, with two positioning pins eac
 The 123WaxRing wizard prepares the toolpaths for this milling process: a sequence of just eleven dialog screens that allows you to select the geometry file, orientate it, choose which wax block to use, choose supports and precision, decide if roughing is needed, calculate the toolpaths and send them to the machine.
 Watch the short movie above, which shows you the complete process.
 
-The system accepts jewelry designs from any 3D CAD system, for instance Rhino, Jewelcad, Matrix, 3Design. Toolpaths also can be generated for any CNC milling machine. The fixture has been made to fit the Roland Jewela machine (JWX-10), however with an Adapter many other machines can be used as well (rotation axis needed).
+The system accepts jewelry designs from any 3D CAD system, for instance Rhino, Jewelcad, Matrix, 3Design. Toolpaths also can be generated for any CNC milling machine. The fixture has been made to fit the Roland Jewela machine (JWX-10), however with an [Adapter](https://www.deskproto.com/products/123waxring.php#sherlineadapter) many other machines can be used as well (rotation axis needed).
 Note: the fixture works well with the Roland MDX-40, however on the new MDX-40A the rotation axis is too far to the left, positioning the fixture partially outside the machine's working area.
 ![image](https://www.deskproto.com/photos/123waxblocks.jpg)
 ![image](https://www.deskproto.com/photos/123onjewela.jpg)
