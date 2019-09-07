@@ -61,21 +61,21 @@ Depending on the project you’ve decided to start with you’ll need to know wh
 Wax sheets
 ##  flat-wax-sheets
 ![image](https://www.cooksongold.com/blog/wp-content/uploads/2019/03/998_354__12-300x225.jpg)
-Wax sheets are best used to form a raised design of no more than a few millimetres. Most wax sheets are easily pliable at room temperature making it simple to apply drawings and cut and file away, leaving behind a raised relief that you can add to pendants, brooches or earrings. The best thing about using wax sheets is that you can be incredibly accurate even with the smallest of designs.
+[Wax sheets](https://www.cooksongold.com/Jewellery-Tools/Ferris-Flat-Casting-Wax-Sheets,----Pink,-Box-Of-15-prcode-998-354) are best used to form a raised design of no more than a few millimetres. Most wax sheets are easily pliable at room temperature making it simple to apply drawings and cut and file away, leaving behind a raised relief that you can add to pendants, brooches or earrings. The best thing about using wax sheets is that you can be incredibly accurate even with the smallest of designs.
 
-Wax blocks are easily sawed, carved, drilled or milled and can even be turned on a lathe. Wax blocks burn out cleanly from moulds, are highly flexible and can be used for creating extremely thin wall sections.
+[Wax blocks](https://www.cooksongold.com/Jewellery-Tools/-Range=Wax_%5E_Wax_working_equipment/-Size=0/-Type=Wax_Block/-Brand=0/-Font=0/&prdsearch=y&show=N) are easily sawed, carved, drilled or milled and can even be turned on a lathe. Wax blocks burn out cleanly from moulds, are highly flexible and can be used for creating extremely thin wall sections.
 
 Top tip: Using tracing paper to mark your design out on wax sheet? Puncture the outline of your design with a push pin so that you can accurately saw your design along the puncture marks.
 
 ##  wax-tubes
 ![image](https://www.cooksongold.com/blog/wp-content/uploads/2019/03/998_261__12-300x225.jpg)
 
-Wax tubes are best kept for producing rings but can also be used to create pendants and medallions depending on your design. There are two main types of wax tubes you can pick up. Each one has a slightly different purpose. Choose the completely round wax tube when making a simple ring shank with no raised settings or designs that may require more material at the shoulders of the ring shank. For these more complex designs, use the flat sided wax tube. This will leave you more wax to carve out your complex design.
+[Wax tubes](https://www.cooksongold.com/category_select.jsp?query=wax+wire&filterCategory=Jewellery+Tools&channel=uk&followSearch=9737&format=XML&omitContextName=true) are best kept for producing rings but can also be used to create pendants and medallions depending on your design. There are two main types of wax tubes you can pick up. Each one has a slightly different purpose. Choose the completely round wax tube when making a simple ring shank with no raised settings or designs that may require more material at the shoulders of the ring shank. For these more complex designs, use the flat sided wax tube. This will leave you more wax to carve out your complex design.
 
 ## wax-wires
 ![image](https://www.cooksongold.com/blog/wp-content/uploads/2019/03/998_276__12-300x225.jpg)
 
-If you’re experimenting with layering wax onto your design for more of a three-dimensional effect, you can also use wax wires. These tend to come in assorted sizes and shapes and can be molded to create decorative elements on rings or on settings to complement a stone you’re using. They can even be used to simply add more height to the wax sheet that you’re working with too.
+If you’re experimenting with layering wax onto your design for more of a three-dimensional effect, you can also use [Wax wires](https://www.cooksongold.com/Jewellery-Tools/Ferris-Cowdery-Wax-Profile-Wires---Set-Assortment-Of-23-prcode-998-276). These tend to come in assorted sizes and shapes and can be molded to create decorative elements on rings or on settings to complement a stone you’re using. They can even be used to simply add more height to the wax sheet that you’re working with too.
 
 Top tip: Practice using the different shaped wax wires to produce your own findings such as hinges and clasps. This can be fiddly, but you’ll soon find a style and technique that works for you.
 
@@ -83,19 +83,19 @@ Wax saw blades
 ## wax-saw-blades
 ![image](https://www.cooksongold.com/blog/wp-content/uploads/2019/03/999_BAN__12-300x225.jpg)
 
-Already have your jeweller’s saw? Great. You’ll just need to buy some specific wax saw blades. These blades are coarse and spiral shaped so that they’re less likely to get clogged up with wax as you work. As the teeth of the blade are spiraled, this means that you’re not limited to sawing in a forward motion and you’re not limited to the depth of your piercing saw either.
+Already have your jeweller’s saw? Great. You’ll just need to buy some specific [Wax saw blades](https://www.cooksongold.com/Jewellery-Tools/Wax-Saw-Blades,-Bundle-Of-12-prcode-999-BAN). These blades are coarse and spiral shaped so that they’re less likely to get clogged up with wax as you work. As the teeth of the blade are spiraled, this means that you’re not limited to sawing in a forward motion and you’re not limited to the depth of your piercing saw either.
 
 Wax files
 ## wax-files
 ![image](https://www.cooksongold.com/blog/wp-content/uploads/2019/03/999_AZX__12-300x225.jpg)
 
-For shaping and finishing off your wax cast, wax files are a must-have. You’ll notice that specialist wax files are coarser than most metal working files to cut through the wax as you initially shape your design. You can also invest in specialist wax carving needle files of all shapes and sizes so that you can create intricate lines and patterns with ease.
+For shaping and finishing off your wax cast, wax files are a must-have. You’ll notice that specialist [Wax files](https://www.cooksongold.com/Jewellery-Tools/Wax-Files-economy-Set-Of-6-prcode-999-AZX) are coarser than most metal working files to cut through the wax as you initially shape your design. You can also invest in specialist wax carving needle files of all shapes and sizes so that you can create intricate lines and patterns with ease.
 
 Wax ring stick
 ## wax-ring-stick
 ![image](https://www.cooksongold.com/blog/wp-content/uploads/2019/03/999_BAGP_12-300x225.jpg)
 
-The wax ring stick is essential when creating your own rings with wax carving tools. It will allow you to accurately size your ring without much effort at all. It is almost identical to a triblet apart from its sharp bladed edge. It’s this blade that cuts through the wax as you turn it inside of the wax ring shank. As you twist the ring stick, it will leave behind curls of wax and give you an accurate read of the size as you work.
+The [Wax ring stick](https://www.cooksongold.com/Jewellery-Tools/-Range=Wax_%5E_Wax_working_equipment/-Size=0/-Type=Sticks/-Brand=0/-Font=0/&prdsearch=y&show=N) is essential when creating your own rings with wax carving tools. It will allow you to accurately size your ring without much effort at all. It is almost identical to a triblet apart from its sharp bladed edge. It’s this blade that cuts through the wax as you turn it inside of the wax ring shank. As you twist the ring stick, it will leave behind curls of wax and give you an accurate read of the size as you work.
 
 Wax carving tools for professionals (those you’ll WANT to invest in)
 The below are our favourite carving tools you’ll be lusting after as your wax carving projects progress. These professional wax working tools will speed up your carving process making it much easier to manufacture your designs in bulk and experiment with new wax carving techniques.
@@ -106,13 +106,13 @@ Wax carver set
 
 For precision carving and an infinite number of shaping tricks and techniques you’ll need to pick up a wax carver set. This can include several hand carving tools with pointed, flat and rounded edges to help you precisely shape your wax. There are multiple wax carving tool sets to choose from, so make sure that you choose the one that best suits your work and your budget. You’ll need to experiment in order to get a better idea of exactly what works for you, so if possible, borrow from a friend or colleague until you figure out which types of wax carving tools suit you.
 
-Did you know? Leading wax carving professional Kate Wolf has produced her own brand of Wolf wax carving tools with varied tips ranging from scribes and hollowers to scalpels and detail knives. They’re a great investment when you want to expand on your wax carving tool kit.
+Did you know? Leading wax carving professional Kate Wolf has produced her own brand of [Wolf wax carving tools](https://www.cooksongold.com/Jewellery-Tools/-Range=Wax_%5E_Wax_working_equipment/-Size=0/-Type=0/-Brand=Wolf/-Font=0/&prdsearch=y&show=N) with varied tips ranging from scribes and hollowers to scalpels and detail knives. They’re a great investment when you want to expand on your wax carving tool kit.
 
 Electric wax carver
 ## foredom-wax-carver
 ![image](https://www.cooksongold.com/blog/wp-content/uploads/2019/03/999_FD20_12-300x225.jpg)
 
-If you’re looking into speeding up your hand carving process you may want to invest in an electric wax carver. Most electric carvers will come with a selection of tips and are mains operated. With the luxury of a heated tip and a pen-like grip, wax carving becomes easier and quicker. An electric wax carver is a no brainer if you’re making wax casting your focus as a jeweller.
+If you’re looking into speeding up your hand carving process you may want to invest in an [electric wax carver](https://www.cooksongold.com/Jewellery-Tools/Foredom-Electric-Wax-Carver-With-3-Tips-prcode-999-FD20). Most electric carvers will come with a selection of tips and are mains operated. With the luxury of a heated tip and a pen-like grip, wax carving becomes easier and quicker. An electric wax carver is a no brainer if you’re making wax casting your focus as a jeweller.
 
 Top tip: Use a low heat for more intricate patterns and switch to a high heat when cutting through harder waxes.
 
