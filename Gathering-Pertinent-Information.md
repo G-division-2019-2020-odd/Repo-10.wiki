@@ -32,13 +32,20 @@ A revolutionary new approach, making it really easy to create jewelry wax models
 So far the creation of jewelry wax models on a CNC milling machine has been more complex than on a 3D wax printer. For milling it was needed to mount the correct fixtures, create a wax-block of the correct size, mount the correct cutters, set the workpiece zero points and so on.
 
 We proudly present the revolutionary new 123WaxRing system (patented) that eliminates most of these steps. Three times you need to fasten one screw, that's all.
-1. How does it work
-2. Advantages
-3. Limitations
-4. Sherline-Roland adapter
-5. Availability and prices
-6. Resources
-7. 123WaxModel
+
+[1. How does it work](https://www.deskproto.com/products/123waxring.php#howdoesitwork)
+
+[2. Advantages](https://www.deskproto.com/products/123waxring.php#advantages)
+
+[3. Limitations](https://www.deskproto.com/products/123waxring.php#limitations)
+
+[4. Sherline - Roland adapter](https://www.deskproto.com/products/123waxring.php#sherlineadapter)
+
+[5. Availability and prices](https://www.deskproto.com/products/123waxring.php#prices)
+
+[6. Resources](https://www.deskproto.com/products/123waxring.php#resources)
+
+[7. 123WaxModel](https://www.deskproto.com/products/123waxring.php#123waxmodel)
 
 ### 1. How does it work
 The 123WaxRing system is a combination of the 123WaxRing Wizard in the DeskProto CAM software and the 123WaxRing Fixture for your milling machine.
