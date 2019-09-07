@@ -1,7 +1,7 @@
 # NEED STATEMENT
 For an upcoming event in KLETECH, there is a need for a fully automatic Wax Carving Machine in order to entertain the audience.
 ### Introduction:-
-Wax Carving is thr shaping of wax using tools usually associated with machining: rotary tools, saws, files and burins or gravers. Actual knives can be used and most certainly are, but the hardness of the material is such that they are not the ideal tool, generally.
+Wax Carving is the shaping of wax using tools usually associated with machining: rotary tools, saws, files and burins or gravers. Actual knives can be used and most certainly are, but the hardness of the material is such that they are not the ideal tool, generally.
 A fully Automatic robotic wax carving machine is a device which will take an input from the user to select the desired wax model and then carve a wax piece to produce the model. All this will be done with the use of motors, gears, metal brackets, solenoids and more components. Manufacturers and Designers have been designing and manufacturing these machines for a while now and are already in use in many jewellery shops to showcase some jewellery models. In order to design and build a wax carving machine, one must obtain a myriad of crucial skills for the interdisciplinary artform, including knowledge of jewellery, electrical engineering, computer science, mechanical engineering, and machining (how to use a mill, lathe and welding equipment). From programming microcontrollers, to programming real-time system code, to using motors, gears and solenoids in conjunction with sensor technology while still having an artistic mind about the look, feel, transportability of the devices being designed, and most importantly, the designing skills to create brilliant looking wax models.
 ### 1.Information sources
 YouTube Videos and Other Online Websites
@@ -13,7 +13,7 @@ This is an industrial level 4 Axis CNC Router Wax Carving machine that is being 
 ![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/existing%20solution%201.jpg)
 
 This is a mould created by a carving machine into which wax can be poured and removed after forming. This can be done using some high RPM DC motors and sharp metal tips attached to the motors, along with an Arduino mega board to control all these operations. This is one of the methods by which a desired wax model can be obtained. However the was workpiece is not directly carved by a machine, first a mould is made by a carving machine and then hot wax is poured into the mould.
-### 2. What are the existing solutions to the problem?
+### 2. The existing solutions to the problem.
 Mini CNC Machine
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/mini%20cnc2.jpg)
@@ -121,9 +121,8 @@ If you’re already familiar with pendant motors for drilling and polishing meta
 
 These are our top picks when it comes to wax carving tools. Whatever stage you’re at – whether you’re a complete beginner, or pro looking to revamp your tool kit – find everything you need from our selection of wax carving tools and wax working equipment.
 
-###Equipments used:
-
-###Arduino starter kit:
+## Equipments used:
+## Arduino starter kit:
 
 |s.no|component name|quantity|image links|price|
 |---|------------------|------|-----------------------------------------------------|-------|
