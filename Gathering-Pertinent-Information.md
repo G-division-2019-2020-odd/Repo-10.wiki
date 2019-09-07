@@ -119,7 +119,7 @@ Top tip: Use a low heat for more intricate patterns and switch to a high heat wh
 ## Wax shaping burrs
 If you’re already familiar with pendant motors for drilling and polishing metal work, you’re in luck! This tool can easily be transformed into a wax carving tool simply by adding a specific wax carving burr. You may be able to use some of your existing pendant drill burrs to experiment with your own wax carving techniques. Just make sure that the burrs you’re using a strong enough to cut through the wax. High quality steel burrs should do the trick.
 
-These are our top picks when it comes to wax carving tools. Whatever stage you’re at – whether you’re a complete beginner, or pro looking to revamp your tool kit – find everything you need from our selection of wax carving tools and wax working equipment.
+These are our top picks when it comes to wax carving tools. Whatever stage you’re at – whether you’re a complete beginner, or pro looking to revamp your tool kit – find everything you need from our selection of [Wax carving tools and equipments](https://www.cooksongold.com/Jewellery-Tools/-Range=Wax_%5E_Wax_working_equipment/-Size=0/-Type=0/-Brand=0/-Font=0/&prdsearch=y).
 
 ## Equipments used:
 ## Arduino starter kit:
