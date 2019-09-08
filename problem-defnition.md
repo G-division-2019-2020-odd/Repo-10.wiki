@@ -1,5 +1,5 @@
 |S.NO|QUESTIONS|REQUIREMENTS|O\F\C|
-|----|-------------------------------------------------------|--------------------------------------------|--|
+|----|-------------------------------------------------------|--------------------------------------------|-----|
 |01|What should be the size of machine?|2×2×2 ft|C|
 |02|What could be the cost of the machine?|less than 4000Rs|C|
 |03|Does the machine would be automated or manual?|semiautomated|O|
@@ -18,12 +18,12 @@
 
 # Pairwise comparision chart(PCC)
 
-|Objectives|safety|portability|||
-|----------------|---------------|------------|---------------|-------------|
-|safety|***|1|1|1|
-|Portability|0|***|1|0|
-|power consumption|0|1|***|0|
-|durability|0|1|1|***|
+|Objectives|safety|portability|||score|
+|----------------|---------------|------------|---------------|-------------|-----|
+|safety|***|1|1|1|3|
+|Portability|0|***|1|0|1|
+|power consumption|0|1|***|0|1|
+|durability|0|1|1|***|2|
 
 
 ##  Problem definition:
