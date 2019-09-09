@@ -15,18 +15,26 @@
 |13|Do you want notification after the completion of carving?|yes|F|
 |14|do you need lights in machine so you can seen the carving?|yes|F|
 
+|objectives|Requirements|
+|-------------------------|--------------------------------------------------------------------|
 
 # Pairwise comparision chart(PCC)
 
-|Objectives|safety|portability|||score|
-|----------------|---------------|------------|---------------|-------------|-----|
-|safety|***|1|1|1|3|
-|Portability|0|***|1|0|1|
-|power consumption|0|1|***|0|1|
-|durability|0|1|1|***|2|
-
+|Objectives|safety|portability||user friendly|
+|safety||***|1||1||1|
+|Portability||0||***||1||0|
+|user friendly||0||1||***||0|
+|||0||1||1||***|
 
 ##  Problem definition:
-Design a wax carving machine which is saftier and durable, portable,semiautomated and which is of the volume 2 cubic ft having the cost of Rs.4000 or less and usable on electricity and user friendly.
+
+### PROBLRM DEFNITION 1.1:
+Design a wax carving machine which is saftier, portable,semiautomated and have the battery backup.
+
+### PROBLEM DEFNITION 1.2
+Design a wax carving machine which is saftier, portable,semiautomated with battery backup and of the cost less than 4000Rs, size 2 cibic ft and can carve 2 waxes at a time.
+
+### PROBLEM DENITION 1.3:
+Design a wax carving machine which is saftier, portable,semiautomated with battery backup and of the cost less than 4000Rs, size 2 cibic ft and can carve 2 waxes at a time, should indicate after completion.
 
 
