@@ -65,18 +65,25 @@
 3.user friendly
 4.compactness
 
-Based on the above information,we have done following problem definitions with different versions where 1.1 contains OBJECTIVES 1.2 OBJECTIVES+CONSTRAINTS 1.3 OBJECTIVES+CONSTRAINTS+FUNCTIONS
+Based on the above information, we have done following problem definitions with different versions where 1.1 contains OBJECTIVES 1.2 OBJECTIVES+CONSTRAINTS 1.3 OBJECTIVES+CONSTRAINTS+FUNCTIONS
 
 
 ##  Problem definition:
 
-### PROBLRM DEFNITION 1.1:
-Design a wax carving machine which is saftier, portable,semiautomated and have the battery backup.
+### PROBLEM DEFINITION 1.1:
+Design a wax carving machine that is safer, portable, semiautomated and have the battery backup.
+## 1.2. Identify the constraints
+1. Cost of the machine must be around Rs.4000
+2. The weight of the machine must be approximate 4-5kg  
+3. Minimum age required for operating machine.16
+4. Dimentions:2*2*2ft
 
-### PROBLEM DEFNITION 1.2
-Design a wax carving machine which is saftier, portable,semiautomated with battery backup and of the cost less than 4000Rs, size 2 cibic ft and can carve 2 waxes at a time.
+### PROBLEM DEFINITION 1.2
+Design a wax carving machine which is safer, portable, semiautomated with battery backup and of the cost less than 4000Rs, size 2 cubic ft and can carve 2 waxes at a time.
 
-### PROBLEM DENITION 1.3:
-Design a wax carving machine which is saftier, portable,semiautomated with battery backup and of the cost less than 4000Rs, size 2 cibic ft and can carve 2 waxes at a time, should indicate after completion.
+## 
+
+### PROBLEM DEFINITION 1.3:
+Design a wax carving machine which is safer, portable, semiautomated with battery backup and of the cost less than 4000Rs, size 2 cubic ft and can carve 2 waxes at a time, should indicate after completion.
 
 
