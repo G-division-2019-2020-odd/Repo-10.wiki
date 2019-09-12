@@ -24,12 +24,14 @@
 |14|do you need lights in machine so you can seen the carving?|yes|F|
 
 
-|OBJECTIVES|
-|-----------------|
-|Safety|
-|user friendly|
-|portability|
-|compactness|
+## identify objectives
+ 1)Safety
+
+ 2)user friendly
+
+ 3)portability
+
+ 4)compactness
 
 
 
