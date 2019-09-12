@@ -22,6 +22,13 @@
 |12|do you want holders to hold the wax while carving?|yes|F|
 |13|Do you want notification after the completion of carving?|yes|F|
 |14|do you need lights in machine so you can seen the carving?|yes|F|
+### List of design objectives
+* Machine should be safe
+* Machine should be user-friendly
+* Machie should be portable
+* Runs on electricity
+* Wax must be used
+* Minimal amount of time should be required for carving 
 
 
 ## identify objectives
