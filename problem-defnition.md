@@ -15,16 +15,32 @@
 |13|Do you want notification after the completion of carving?|yes|F|
 |14|do you need lights in machine so you can seen the carving?|yes|F|
 
-|objectives|Requirements|
-|-------------------------|--------------------------------------------------------------------|
+
+|OBJECTIVES|
+|-----------------|
+|Safety|
+|user friendly|
+|portability|
+|compactness|
+
+
 
 # Pairwise comparision chart(PCC)
 
-|Objectives|safety|portability|user friendly|score|
-|-------------------|----------------------|------------------------|-----------------------|------|
-|safety|***|1|1|2|
-|Portability|0|***|1|1|
-|user friendly|0|1|***|1|
+|Objectives|safety|portability|user friendly|compactness|score|
+|-------------------|----------------------|------------------------|-----------------------|-------------|-----|
+|safety|***|1|1|1|3|
+|Portability|0|***|1|1|2|
+|user friendly|0|1|***|1|2|
+|compactness|0|0|0|***|0|
+
+### Ranking
+1.Safety
+2.portability
+3.user friendly
+4.compactness
+
+Based on the above information,we have done following problem definitions with different versions where 1.1 contains OBJECTIVES 1.2 OBJECTIVES+CONSTRAINTS 1.3 OBJECTIVES+CONSTRAINTS+FUNCTIONS
 
 
 ##  Problem definition:
