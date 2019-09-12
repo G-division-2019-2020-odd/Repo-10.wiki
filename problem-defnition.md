@@ -22,6 +22,15 @@
 |12|do you want holders to hold the wax while carving?|yes|F|
 |13|Do you want notification after the completion of carving?|yes|F|
 |14|do you need lights in machine so you can seen the carving?|yes|F|
+|15|what should be the weight of the machine|4-5kg|c|
+
+# Following was the information obtained through the basic research and client interaction
+|sl.no.|observation|requirements|
+|-------|----------|-------------|
+|1|what should be the cost of the machine|Rs.4000|
+|2|what should be the area covered by the machine|2*2*2ft|
+|3|what should be the weight of the mchine|4-5kg|
+
 ### List of design objectives
 * Machine should be safe
 * Machine should be user-friendly
@@ -32,13 +41,12 @@
 
 
 ## identify objectives
- 1)Safety
-
- 2)user friendly
-
- 3)portability
-
- 4)compactness
+|sl.no.|objectives|
+|------|------------|
+|1|Safety|
+|2|user-friendly|
+|3|portability|
+|4|compactness|
 
 
 
