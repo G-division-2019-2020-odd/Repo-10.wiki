@@ -1,3 +1,11 @@
+### O-objectives
+### c-constraints
+### F-functions
+
+
+
+
+
 |S.NO|QUESTIONS|REQUIREMENTS|O\F\C|
 |----|-------------------------------------------------------|--------------------------------------------|-----|
 |01|What should be the size of machine?|2×2×2 ft|C|
