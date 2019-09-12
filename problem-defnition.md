@@ -22,10 +22,10 @@
 
 |Objectives|safety|portability|user friendly|score|
 |-------------------|----------------------|------------------------|-----------------------|------|
-|safety|***|1|1|1|
-|Portability|0|***|1|0|
-|user friendly|0|1|***|0|
-|0|1|1|***|
+|safety|***|1|1|2|
+|Portability|0|***|1|1|
+|user friendly|0|1|***|1|
+
 
 ##  Problem definition:
 
