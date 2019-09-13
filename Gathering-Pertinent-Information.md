@@ -128,9 +128,3 @@ If you’re already familiar with pendant motors for drilling and polishing meta
 
 These are our top picks when it comes to wax carving tools. Whatever stage you’re at – whether you’re a complete beginner, or pro looking to revamp your tool kit – find everything you need from our selection of [Wax carving tools and equipments](https://www.cooksongold.com/Jewellery-Tools/-Range=Wax_%5E_Wax_working_equipment/-Size=0/-Type=0/-Brand=0/-Font=0/&prdsearch=y).
 
-## Equipments used:
-## Arduino starter kit:
-
-|s.no|component name|quantity|image links|price|
-|---|------------------|------|-----------------------------------------------------|-------|
-
