@@ -28,7 +28,7 @@
 |sl.no.|observation|requirements|
 |-------|----------|-------------|
 |1|what should be the cost of the machine|Rs.4000|
-|2|what should be the area covered by the machine|2*2*2ft|
+|2|what should be the area covered by the machine|2cubeft|
 |3|what should be the weight of the mchine|4-5kg|
 
 ### List of design objectives
