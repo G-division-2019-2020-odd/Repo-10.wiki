@@ -28,7 +28,7 @@
 |sl.no.|observation|requirements|
 |-------|----------|-------------|
 |1|what should be the cost of the machine|Rs.4000|
-|2|what should be the area covered by the machine|2cubeft|
+|2|what should be the area covered by the machine|2×2×2ft|
 |3|what should be the weight of the mchine|4-5kg|
 
 ### List of design objectives
@@ -76,10 +76,10 @@ Design a wax carving machine that is safer, portable, semiautomated and have the
 1. Cost of the machine must be around Rs.4000
 2. The weight of the machine must be approximate 4-5kg  
 3. Minimum age required for operating machine.16
-4. Dimentions:2*2*2ft
+4. Dimentions:2×2×2ft
 
 ### PROBLEM DEFINITION 1.2
-Design a wax carving machine which is safer, portable, semiautomated with battery backup and of the cost less than 4000Rs, size 2 cubic ft and can carve 2 waxes at a time.
+Design a wax carving machine which is safer, portable, semiautomated with battery backup and of the cost less than 4000Rs, size 2×2×2 ft and can carve 2 waxes at a time.
 
 ## 
 
