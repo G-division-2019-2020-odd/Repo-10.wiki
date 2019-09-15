@@ -3,3 +3,9 @@
 # Black box 
 
 ![image 1](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/Capture.PNG)
+
+|INPUTS|OUTPUTS|
+|------------------|----------------------|
+|Electricity|Heat|
+|Wax|Required shape|
+|commands|Indication|
