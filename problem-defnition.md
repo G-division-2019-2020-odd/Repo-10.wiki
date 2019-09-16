@@ -18,11 +18,12 @@
 |08|machine should be closed or open|closed|O|
 |09|Time for designing the machine|3 Months|C|
 |10|Does the machine should be portable ?|yes|O|
-|11|how many shapes do you want carve by the machine ?|2|C|
+|11|how many shapes do you want carve by the machine ?|1|C|
 |12|do you want holders to hold the wax while carving?|yes|F|
 |13|Do you want notification after the completion of carving?|yes|F|
 |14|do you need lights in machine so you can seen the carving?|yes|F|
 |15|what should be the weight of the machine|4-5kg|c|
+|16|auto sleep mode|yes|F|
 
 # Following was the information obtained through the basic research and client interaction
 |sl.no.|observation|requirements|
