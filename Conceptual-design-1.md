@@ -22,5 +22,18 @@
 
 
 
+
+
+
 ## Glass Box
 ![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/Capture1.PNG)
+
+
+## Mean Table
+|s.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|------|--------------------------|-------------|-------------------|--------------------|-----------------------|
+|01|Power supply|Battery|cell|electricity|Muscular power|
+|02|Input source(wax)|cubical|cylindrical|plane sheet|circular|
+|03|Carving tool|sharp pin|blades|knife|
+|04|Indication|Buzzer|light|vibration|display screen|
+
