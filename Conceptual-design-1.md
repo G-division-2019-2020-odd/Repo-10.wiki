@@ -9,3 +9,6 @@
 |Electricity|Heat|
 |Wax|Required shape|
 |commands|Indication|
+
+
+## Functional tree
