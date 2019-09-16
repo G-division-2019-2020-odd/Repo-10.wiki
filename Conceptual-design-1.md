@@ -29,7 +29,7 @@
 ![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/Capture1.PNG)
 
 
-## Mean Table
+## Morphological chart(Morph chart).
 |s.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|--------------------------|-------------|-------------------|--------------------|-----------------------|
 |01|Power supply|Battery|cell|electricity|Muscular power|
