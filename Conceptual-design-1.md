@@ -35,6 +35,6 @@
 |------|--------------------------|-------------|-------------------|--------------------|-----------------------|
 |01|Carving|sharp blades|DC motor|stepper motor||
 |02|Detecting|IR sensor|capacitive sensor|pressure sensors|Ultrasonic ssensor|
-|03|Holding wax|clips|cylindrical clips|cubical clips||
-|04||||||
-
+|03|Holding wax|clips|cylindrical clips|cubical clips|vertical holders|
+|04|Movement|belt drive|Gear drive|relative motion|rack&penion|
+|05|Indication|beep sound|LED lights|LCD display|Mobie notification|
