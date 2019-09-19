@@ -35,6 +35,6 @@
 |------|--------------------------|-------------|-------------------|--------------------|-----------------------|
 |01|Carving|sharp blades|DC motor|stepper motor||
 |02|Detecting|IR sensor|capacitive sensor|pressure sensors|Ultrasonic ssensor|
-|03||sharp pin|blades|knife|
-|04|Indication|Buzzer|light|vibration|display screen|
+|03|Holding wax|clips|cylindrical clips|cubical clips||
+|04||||||
 
