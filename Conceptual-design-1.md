@@ -33,7 +33,7 @@
 ## Morphological chart(Morph chart).
 |s.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|--------------------------|-------------|-------------------|--------------------|-----------------------|
-|01|Power supply|Battery|cell|electricity|Muscular power|
+|01|Carving|sharp blades|DC motor|stepper motor||
 |02|Input source(wax)|cubical|cylindrical|plane sheet|circular|
 |03|Carving tool|sharp pin|blades|knife|
 |04|Indication|Buzzer|light|vibration|display screen|
