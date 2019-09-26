@@ -38,3 +38,6 @@
 |03|Holding wax|clips|cylindrical clips|cubical clips|vertical holders|
 |04|Movement|belt drive|Gear drive|relative motion|rack&penion|
 |05|Indication|Alarm|LED lights|LCD display|Mobie notification|
+
+##Design
+
