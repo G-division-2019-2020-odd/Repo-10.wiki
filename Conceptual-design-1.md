@@ -39,7 +39,7 @@
 |04|Movement|belt drive|Gear drive|relative motion|rack&penion|
 |05|Indication|Alarm|LED lights|LCD display|Mobie notification|
 
-##Design1
+## Design1
 
 ![jaskdk](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/WhatsApp%20Image%202019-09-26%20at%209.18.12%20PM%20(1).jpeg)
 
