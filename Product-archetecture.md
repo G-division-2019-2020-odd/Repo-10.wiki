@@ -18,4 +18,4 @@
 ||Material|yes|no|no|
 ||Spatial|yes|no|no|
 
-holding unit sends signals to the detection unit.
+* holding unit sends signals to the detection unit.
