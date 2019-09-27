@@ -14,7 +14,7 @@
 
 
 ## Functional Tree
-![ukrf](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/Function%20tree.pptx)
+![uhjio](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(46).png)
 
 
 
