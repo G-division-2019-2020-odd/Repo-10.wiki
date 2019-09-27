@@ -28,7 +28,7 @@
 
 
 ## Glass Box
-![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/Capture1.PNG)
+![YDYQFWFHU](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(45).png)
 
 
 ## Morphological chart(Morph chart).
