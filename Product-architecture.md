@@ -1,3 +1,9 @@
+
+# Clustering of associated functions and sub-functions into module chunks.
+
+
+
+
 # Interaction details of subsystems
 |||holding unit|indication unit|
 |-------------|--------|------------|--------------|
