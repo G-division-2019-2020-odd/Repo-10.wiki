@@ -30,6 +30,7 @@
 * data is shared between indication and detection unit.
 
 |||holding unit|indication unit|carving unit|
+|--------|------|--------|---------|---------|
 |detection unit|Energy|no|no|no|
 ||Data|yes|yes|yes|
 ||Material|no|no|no|
