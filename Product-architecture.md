@@ -3,6 +3,7 @@
 ![jgkjgjh](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(48).png)
 
 # component hierarchy
+![ytjytgjhgj](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(47).png)
 
 
 
