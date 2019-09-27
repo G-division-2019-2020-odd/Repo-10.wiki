@@ -19,3 +19,20 @@
 ||Spatial|yes|no|no|
 
 * holding unit sends signals to the detection unit.
+
+|||holding unit|carving unit|detection unit|
+|----|-----|---------|---------|-----------|
+|indication unit|Energy|no|no|no|
+||Data|no|no|yes|
+||Material|no|no|no|
+||Spatial|no|no|no|
+
+* data is shared between indication and detection unit.
+
+|||holding unit|indication unit|carving unit|
+|detection unit|Energy|no|no|no|
+||Data|yes|yes|yes|
+||Material|no|no|no|
+||Spatial|no|no|no|
+
+* detection unit sends signals for proper working for subsystems.
