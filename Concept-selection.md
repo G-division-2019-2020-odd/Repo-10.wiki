@@ -12,21 +12,22 @@
 |Ease of use|07|
 |portable|06|
 |use of standerd parts|03|
-
 |cost|02|
-# PUGH chart
-|objectives|design idea 1|design idea 2|design idea 3|design idea 4|
-|----------|-------------|-------------|-------------|--------------|
-|safety|||||
-|Ease of use|||||
-|Portability|||||
-|Use of standerdparts|||||
-|cost|||||
-|+Score|||||
-|-Score|||||
-|Total|||||
 
-The best concept selected is ________________
+# PUGH chart
+|objectives|design idea 1|design idea 2|design idea 3|
+|----------|-------------|-------------|-------------|
+|safety|++|datum|--|
+|Ease of use|+|datum|++|
+|Portability|++|datum|-|
+|Use of standerdparts|++|datum|--|
+|cost|++|datum|+|
+|+Score|45|-|16|
+|-Score|00|-|28|
+|Total|45|-|-12|
+
+The best concept selected is Design 1
+
 
 Justification:
 
