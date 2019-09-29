@@ -26,32 +26,29 @@
 |-Score|00|-|28|
 |Total|45|-|-12|
 
-The best concept selected is Design 1
+The best concept selected is: Design 1
 
 
 Justification:
 
 |Design idea No.|Objective|Score given|Justification|
 |---------------|---------|-------|-----------------------------------------------------|
-|1|Safety|||
-||Ease of use|||
-||portability|||
-||use of standerd parts|||
-||cost|||
-|2|Safety|||
-||Ease of use|||
-||portability|||
-||use of standerd parts|||
-||cost|||
-|3|Safety|||
-||Ease of use|||
-||portability|||
-||use of standerd parts|||
-||cost|||
-|4|Safety|||
-||Ease of use|||
-||portability|||
-||use of standerd parts|||
-||cost|||
+|1|Safety|++||
+||Ease of use|+||
+||portability|++||
+||use of standerd parts|++||
+||cost|++||
+|2|Safety|datum||
+||Ease of use|datum||
+||portability|datum||
+||use of standerd parts|datum||
+||cost|datum||
+|3|Safety|--||
+||Ease of use|++||
+||portability|-||
+||use of standerd parts|--||
+||cost|+||
+
+
 
 
