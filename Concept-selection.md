@@ -8,10 +8,12 @@
 
 |objectives|weightage|
 |-----------|--------|
-|safty||
-|user-friendly||
-|portable||
-|compact||
+|safty|08|
+|Ease of use|07|
+|portable|06|
+|use of standerd parts|03|
+
+|cost|02|
 # PUGH chart
 |objectives|design idea 1|design idea 2|design idea 3|design idea 4|
 |----------|-------------|-------------|-------------|--------------|
