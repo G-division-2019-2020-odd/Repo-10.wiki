@@ -33,21 +33,21 @@ Justification:
 
 |Design idea No.|Objective|Score given|Justification|
 |---------------|---------|-------|-----------------------------------------------------|
-|1|Safety|++||
-||Ease of use|+||
-||portability|++||
-||use of standerd parts|++||
-||cost|++||
+|1|Safety|++|machine is more saftier compared to others|
+||Ease of use|+|easy to handle and requires less humanpower|
+||portability|++|due to smaller size easy to carry|
+||use of standerd parts|++|the materials used are easyly available in market|
+||cost|++|comared to others it requires less money|
 |2|Safety|datum||
 ||Ease of use|datum||
 ||portability|datum||
 ||use of standerd parts|datum||
 ||cost|datum||
-|3|Safety|--||
-||Ease of use|++||
-||portability|-||
-||use of standerd parts|--||
-||cost|+||
+|3|Safety|--|it is not much saftier than above two|
+||Ease of use|++|easy to handle|
+||portability|-|it is not easy to carry|
+||use of standerd parts|--|materials are not easyly available in market|
+||cost|+|it requires low cost compare to datum|
 
 
 
