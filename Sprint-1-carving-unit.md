@@ -3,10 +3,10 @@
 
 |sl.no|part name|materials used|Discription about parts|Quantity|Fabrication|
 |-----------|--------|-----------|-----------|----------|---------|
-|01||||||
-|02||||||
-|03||||||
-|04||||||
+|01|DC motor|||||
+|02|wood|||||
+|03|Led screw|||||
+|04|Nuts&Bolts|||||
 
 
 ## Flow chart
