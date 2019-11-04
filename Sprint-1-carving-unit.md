@@ -4,9 +4,9 @@
 |sl.no|part name|materials used|Discription about parts|Quantity|Fabrication|
 |-----------|--------|-----------|-----------|----------|---------|
 |01|DC motor|-|15 RPM|2|carving|
-|02|wood|||||
-|03|Led screw|||||
-|04|Nuts&Bolts|||||
+|02|wood|plywood|-|2 sqare feet|frame|
+|03|Lead screw|metal|-|2,15cm|movement|
+|04|Nuts&Bolts|metal|-|10|fitting|
 
 
 ## Flow chart
