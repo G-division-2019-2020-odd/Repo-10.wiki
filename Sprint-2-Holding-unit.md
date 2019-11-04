@@ -3,7 +3,7 @@
 |sl.no|Part name|materials used|Discription about parts|Quantity|Fabrication|
 |------|---------|--------------|----------------------|---------|-----------|
 |01|DC motor|-|3.5RPM|1|rotation|					
-|02||||||					
+|02|holding clips|metal|-|1|holding|					
 |03||||||					
 |04||||||					
 
