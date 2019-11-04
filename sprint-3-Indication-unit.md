@@ -2,7 +2,7 @@
 
 |sl.no|part name|Materials used|Discription about parts|Quantity|Fabrication|
 |-----|----------|-------------|------------------------|--------|-----------|
-|01||||||					
+|01|LED lights|semiconductor diode|-|4|indication|					
 |02||||||					
 |03||||||					
 |04||||||		
