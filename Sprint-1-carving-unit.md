@@ -3,7 +3,7 @@
 
 |sl.no|part name|materials used|Discription about parts|Quantity|Fabrication|
 |-----------|--------|-----------|-----------|----------|---------|
-|01|DC motor|||||
+|01|DC motor|-|15 RPM|2|carving|
 |02|wood|||||
 |03|Led screw|||||
 |04|Nuts&Bolts|||||
