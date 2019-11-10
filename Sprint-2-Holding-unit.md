@@ -1,3 +1,10 @@
+## Holding and rotating
+![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/rotating.PNG)
+
+
+
+
+
 ## Bill of materials
 
 |sl.no|Part name|materials used|Discription about parts|Quantity|Fabrication|
