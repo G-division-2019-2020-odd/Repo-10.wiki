@@ -1,5 +1,7 @@
 ## Horizontal Axis
 ![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/x%20axis.PNG)
+## Vertical Axis
+![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/y%20axis.PNG)
 
 
 
