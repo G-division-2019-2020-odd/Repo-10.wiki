@@ -15,10 +15,12 @@
 
 |sl.no|part name|materials used|Discription about parts|Quantity|Fabrication|
 |-----------|--------|-----------|-----------|----------|---------|
-|01|DC motor|-|15 RPM|2|carving|
-|02|wood|plywood|-|2 sqare feet|frame|
+|01|DC motor|-|200 RPM|2|carving|
+|02|Foam board|-|-|40*60 cm|frame|
 |03|Lead screw|metal|-|2,15cm|movement|
 |04|Nuts&Bolts|metal|-|10|fitting|
+|05|Angle clamps|metal| "1"|15|mechanical support|
+|06|Stepper motor|-|4.2kgcm|2|movement|
 
 
 ## Flow chart
