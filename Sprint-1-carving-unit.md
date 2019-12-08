@@ -21,6 +21,7 @@
 |04|Nuts&Bolts|metal|-|10|fitting|
 |05|Angle clamps|metal| "1"|15|mechanical support|
 |06|Stepper motor|-|4.2kgcm|2|movement|
+|07|Aluminium rod|aluminium|8mm|4|-|
 
 
 ## Flow chart
