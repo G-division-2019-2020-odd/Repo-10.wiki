@@ -15,12 +15,12 @@
 
 |sl.no|part name|materials used|Discription about parts|Quantity|Fabrication|
 |-----------|--------|-----------|-----------|----------|---------|
-|01|DC motor|-|200 RPM|2|carving|
+|01|dc motor|-|200 rpm|1|carving|
 |02|Foam board|-|-|40*60 cm|frame|
 |03|Lead screw|metal|-|2,15cm|movement|
 |04|Nuts&Bolts|metal|-|10|fitting|
 |05|Angle clamps|metal| "1"|15|mechanical support|
-|06|Stepper motor|-|4.2kgcm|2|movement|
+|06|Stepper motor|-|4.2 kg/cm|2|movement|
 |07|Aluminium rod|aluminium|8mm|4|-|
 
 
