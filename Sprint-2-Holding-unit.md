@@ -20,3 +20,4 @@
 
 
 ## circuit diagram
+![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/small%20stepper.jpg)
