@@ -32,7 +32,7 @@
 
 ## circuit diagram
 
-
+![](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/stepper%20a4988.jpg)
 
 
 
