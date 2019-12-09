@@ -27,3 +27,15 @@
 ## Flow chart
 
 ![asudf](https://github.com/G-division-2019-2020-odd/Repo-10/blob/master/carving%20unit.PNG)
+
+
+
+## circuit diagram
+![https://www.google.com/url?sa=i&url=https%3A%2F%2Fcircuitdigest.com%2Fmicrocontroller-projects%2Farduino-stepper-motor-control-tutorial&psig=AOvVaw1IdR6uTX-0D6s9lEyOMMuM&ust=1575946199385000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIjDqZ_Hp-YCFQAAAAAdAAAAABAD](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcircuitdigest.com%2Fmicrocontroller-projects%2Farduino-stepper-motor-control-tutorial&psig=AOvVaw1IdR6uTX-0D6s9lEyOMMuM&ust=1575946199385000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIjDqZ_Hp-YCFQAAAAAdAAAAABAD)
+
+
+
+
+
+# Sprint testing
+
